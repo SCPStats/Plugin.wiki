@@ -1,4 +1,4 @@
-![SCPStats - Global Stat Tracking](https://media.discordapp.net/attachments/743646272438796328/832068332324388864/SCPSTATS-logo-title-STROKED.png)
+![SCPStats - Global Stat Tracking](https://media.discordapp.net/attachments/743646272438796328/832099666996101130/SCPSTATS-logobanner2.png)
 
 
 # Welcome to the SCPStats Plugin wiki!
