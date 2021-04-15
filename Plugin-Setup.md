@@ -1,0 +1,1 @@
+inputting info after I add all the categories
