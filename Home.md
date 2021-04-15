@@ -1,0 +1,1 @@
+Welcome to the SCPStats Plugin wiki! Here, you can learn about how to set up the SCPStats Plugin. To get started, head over to setup. You can also view a list of all of SCPStats' features and how to set them up (but you must complete the initial setup first).
