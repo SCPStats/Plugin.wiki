@@ -1,4 +1,4 @@
-(INSERT LOGO LATER)
+![SCPStats - Linking to Discord](https://media.discordapp.net/attachments/743646272438796328/835575561031516210/SCPStats-discord.png)
 
 # Link With Discord
 
