@@ -1,4 +1,4 @@
-## [Home](https://github.com/SCPStats/Plugin/wiki)
+### [Home](https://github.com/SCPStats/Plugin/wiki)
 
 [1 Plugin Installation](https://github.com/SCPStats/Plugin/wiki/Plugin-Installation)
 
